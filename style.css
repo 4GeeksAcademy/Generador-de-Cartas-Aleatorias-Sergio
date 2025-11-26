@@ -1,0 +1,51 @@
+body{
+    background: green;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.card {
+    
+    width: 40vmin; 
+    height: 60vmin; 
+    
+    background-color: white; 
+    border: 1px solid black;
+    border-radius: 10px;
+
+    position: relative; 
+    display: flex; 
+    flex-direction: column;
+    justify-content: space-between; 
+    padding: 8px; 
+}
+
+.heart {
+    color: red;
+    
+}
+
+.diamond {
+    color: red;
+    
+}
+
+.number {
+    font-family: 'Times New Roman', Times, serif;
+    color: black;
+    font-size: 15vmin;
+    text-align: center; 
+}
+
+.top-suit {
+    font-size: 10vmin;
+    line-height: 1;
+}
+
+.bottom-suit {
+    font-size: 10vmin;
+    transform: rotate(180deg);
+    line-height: 1;
+}
